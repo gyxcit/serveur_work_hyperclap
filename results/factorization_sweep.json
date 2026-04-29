@@ -1,0 +1,34 @@
+[
+  {
+    "n": 256,
+    "k": 2,
+    "manifold_dim": 508,
+    "igd": 0.825,
+    "joint": 0.71,
+    "cosine": 0.655
+  },
+  {
+    "n": 128,
+    "k": 4,
+    "manifold_dim": 496,
+    "igd": 0.815,
+    "joint": 0.7225,
+    "cosine": 0.655
+  },
+  {
+    "n": 64,
+    "k": 8,
+    "manifold_dim": 448,
+    "igd": 0.7975,
+    "joint": 0.7025,
+    "cosine": 0.655
+  },
+  {
+    "n": 32,
+    "k": 16,
+    "manifold_dim": 256,
+    "igd": 0.09,
+    "joint": 0.0325,
+    "cosine": 0.655
+  }
+]
